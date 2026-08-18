@@ -1,0 +1,13 @@
+*.xlsx
+__pycache__/
+*.pyc
+.env
+douyin_stats*.db
+/tmp/
+.DS_Store
+node_modules/
+*.bak_*
+auto-reply/.playwright/
+auto-reply/data/
+auto-reply/comments-output/
+playwright-profile/
