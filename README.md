@@ -5,6 +5,27 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+## 🚀 一键安装（推荐，AI 工具自动完成）
+
+把本仓库链接发给任意 AI 编程工具（**Claude Code / Trae / Cursor / OpenCode / Hermes** 等），对它说：
+
+> 帮我安装并配置这个项目：https://github.com/mrsanguo/TzFilm-Douyin-Tool-CrossPlatform
+
+AI 工具会自动：克隆代码 → 检查环境（Python/Node/Chrome）→ 安装依赖 → 引导扫码登录 → 教你使用。
+
+也可以手动执行：
+
+```bash
+python install.py          # 一键装依赖（自动检查环境）
+python douyin_hourly.py --login   # 扫码登录（只需一次）
+python douyin_hourly.py    # 开始抓取数据
+```
+
+> AGENTS.md 已为 AI 工具写好完整安装/使用指南，工具会自动读取。
+> 无需手动安装 Playwright 浏览器（自动使用系统 Chrome）。
+
+---
+
 ## 与原 Mac 版的关系
 
 - 原仓库：[TradingAi666/TzFilm-Douyin-Tool](https://github.com/TradingAi666/TzFilm-Douyin-Tool)（MIT，仅 macOS，数据抓取依赖 AppleScript）
