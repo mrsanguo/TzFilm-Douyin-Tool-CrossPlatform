@@ -37,7 +37,7 @@ BASE_TOKEN = _load_env_var("FEISHU_BASE_TOKEN") or "YOUR_BASE_TOKEN"
 TABLE_OVERVIEW = _load_env_var("FEISHU_TABLE_OVERVIEW") or "YOUR_TABLE_OVERVIEW"
 TABLE_TRACKING = _load_env_var("FEISHU_TABLE_TRACKING") or "YOUR_TABLE_TRACKING"
 TABLE_ACCOUNT  = _load_env_var("FEISHU_TABLE_ACCOUNT") or "YOUR_TABLE_ACCOUNT"
-DB_PATH = os.path.expanduser("~/.hermes/douyin_stats.db")
+DB_PATH = os.environ.get("DOUYIN_DB") or os.path.expanduser("~/.hermes/douyin_stats.db")
 
 def api(method, path, data=None):
     token_resp = _token()
